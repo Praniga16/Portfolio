@@ -521,21 +521,24 @@
 
 .hero-scroll {
   position: absolute;
-
   bottom: 30px;
   left: 7%;
-
   z-index: 5;
-
   color: #756F6B;
-
   font-size: 0.75rem;
-
   letter-spacing: 1px;
-
   user-select: none;
+  animation: scrollBounce 1.8s ease-in-out infinite;
 }
 
+@keyframes scrollBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(7px);
+  }
+}
 
 /* ================================
    DECORATIVE GRID
