@@ -476,6 +476,11 @@
   box-shadow:
     0 10px 30px rgba(0, 0, 0, 0.2);
 }
+.primary-button:focus-visible,
+.secondary-button:focus-visible {
+  outline: 2px solid #E8A5AB;
+  outline-offset: 4px;
+}
 
 
 /* ================================
