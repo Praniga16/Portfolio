@@ -2767,3 +2767,8 @@ footer a:focus-visible {
   outline-offset: 4px;
   border-radius: 3px;
 }
+
+/* Smooth Page Scrolling */
+html {
+  scroll-behavior: smooth;
+}
