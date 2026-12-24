@@ -7,6 +7,7 @@ import Skills from "./sections/Skills";
 import Projects from "./sections/Projects";
 import Contact from "./sections/Contact";
 import Footer from "./sections/Footer";
+import PortfolioChatbot from "./components/PortfolioChatbot";
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
         <Projects />
         <Contact/>
         <Footer/>
+        <PortfolioChatbot />
       </main>
 
     </div>
